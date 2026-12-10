@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Bai00_ThongTinCaNhan/Bai00_ThongTinCaNhan.csproj" />
+  <Project Path="Bai02_QLSinhVien/Bai02_QLSinhVien.csproj" />
+  <Project Path="WinFormsApp1/Bai01_MayTinh.csproj" />
+</Solution>

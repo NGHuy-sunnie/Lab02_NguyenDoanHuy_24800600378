@@ -1,0 +1,9 @@
+{
+  "solution": {
+    "path": "Lab02_NguyenDoanHuy_24800600378.slnx",
+    "projects": [
+      "Bai00_ThongTinCaNhan\\Bai00_ThongTinCaNhan.csproj",
+      "WinFormsApp1\\WinFormsApp1.csproj"
+    ]
+  }
+}
